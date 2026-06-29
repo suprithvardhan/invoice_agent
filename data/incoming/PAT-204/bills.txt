@@ -1,0 +1,11 @@
+BILLING REPORT & INSURANCE CODES - ELEANOR VANCE (PAT-204)
+Patient: Eleanor Vance
+Insurance ID: COV-987213
+Primary Diagnoses: ICD-10 K21.9 (GERD), ICD-10 I10 (Hypertension)
+Fees breakdown:
+- ER Consultation: $750.00
+- Labs & Chemistry: $900.00
+- Medication administration: $120.00
+- Room & Care: $2,800.00
+Total billing sum: $4,570.00
+Discharge Status: Authorized for release

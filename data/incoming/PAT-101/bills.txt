@@ -1,0 +1,9 @@
+BILLING STATEMENT - PAT-101
+Patient Name: James Carter
+Admit Date: 2026-06-25
+Discharge Date: 2026-06-29
+Primary Diagnosis Code: ICD-10 I10
+Insurance Carrier: Medicare Part B
+Itemized Services: Ward Admission ($2,000.00), Pharmacy orders ($200.00)
+Total due: $2,200.00
+Status: Pending billing clearance

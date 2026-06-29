@@ -1,0 +1,27 @@
+[
+  {
+    "patient_id": "PAT-101",
+    "name": "James Carter",
+    "age": 62,
+    "gender": "Male",
+    "active_diagnoses": ["Essential hypertension (ICD-10-CM I10)"]
+  },
+  {
+    "patient_id": "PAT-204",
+    "name": "Eleanor Vance",
+    "age": 58,
+    "gender": "Female",
+    "active_diagnoses": [
+      "Gastro-esophageal reflux disease (ICD-10-CM K21.9)",
+      "Essential hypertension (ICD-10-CM I10)",
+      "Hyperlipidemia, unspecified (ICD-10-CM E78.5)"
+    ]
+  },
+  {
+    "patient_id": "PAT-305",
+    "name": "Arthur Dent",
+    "age": 42,
+    "gender": "Male",
+    "active_diagnoses": ["Hyperlipidemia, unspecified (ICD-10-CM E78.5)"]
+  }
+]

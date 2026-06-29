@@ -1,0 +1,4 @@
+BILLING STATEMENT - ARTHUR DENT (PAT-305)
+Primary code: ICD-10 E78.5
+Charges: $1,200.00
+Status: Approved

@@ -1,0 +1,17 @@
+{
+  "PAT-101": {
+    "diet": "Low sodium, diabetic-friendly diet",
+    "monitoring": "Daily blood pressure monitoring",
+    "exercise": "30 mins walking daily"
+  },
+  "PAT-204": {
+    "diet": "Acid reflux prevention diet (avoid spicy/fatty food), low sodium",
+    "monitoring": "Monitor blood pressure and glucose levels",
+    "exercise": "Cardiac rehabilitation exercises 3 times weekly"
+  },
+  "PAT-305": {
+    "diet": "Low cholesterol diet",
+    "monitoring": "Lipid profile follow-up in 3 months",
+    "exercise": "Moderate aerobic exercises"
+  }
+}

@@ -1,0 +1,8 @@
+LABORATORY AUDIT METRICS - ELEANOR VANCE (PAT-204)
+Run Date: 2026-06-29
+HbA1c Glycated Hemoglobin: 6.8% (Elevated: Normal is < 5.7%)
+LDL Cholesterol: 130 mg/dL (High: Target is < 100 mg/dL)
+Blood Pressure reading: 145/90 mmHg (Stage 2 Hypertension)
+Serum Potassium: 4.4 mEq/L
+Serum Creatinine: 0.8 mg/dL
+Remarks: Elevated lipid profile and borderline hyperglycemia. Blood pressure uncontrolled.

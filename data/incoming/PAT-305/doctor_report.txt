@@ -1,0 +1,15 @@
+PATIENT DEMOGRAPHICS
+Name: Arthur Dent
+Patient ID: PAT-305
+
+DISCHARGE DIAGNOSIS
+Hyperlipidemia, unspecified (ICD-10-CM E78.5)
+
+MEDICATIONS
+Atorvastatin 20mg once daily for high cholesterol.
+
+FOLLOW-UP INSTRUCTIONS
+Low cholesterol diet. Repeat lipid profile in 3 months.
+
+PHYSICIAN SIGNATURE
+Dr. Stephen Strange, MD

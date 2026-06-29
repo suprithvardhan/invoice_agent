@@ -1,0 +1,17 @@
+{
+  "PAT-101": {
+    "Potassium": "4.2 mEq/L (Normal: 3.5 - 5.0)",
+    "Creatinine": "0.9 mg/dL (Normal: 0.6 - 1.2)",
+    "HbA1c": "6.2% (Pre-diabetic)"
+  },
+  "PAT-204": {
+    "HbA1c": "6.8% (Elevated)",
+    "LDL": "130 mg/dL (High)",
+    "BP": "145/90 mmHg (High)"
+  },
+  "PAT-305": {
+    "Total Cholesterol": "240 mg/dL (High)",
+    "LDL": "160 mg/dL (High)",
+    "HDL": "45 mg/dL (Normal)"
+  }
+}

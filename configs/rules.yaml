@@ -1,0 +1,59 @@
+# Validation and Reporting Configuration Rules
+
+mandatory_clinical_fields:
+  - field: "patient_id"
+    description: "Unique patient identification code (e.g. PAT-101)"
+    mandatory: true
+  - field: "patient_name"
+    description: "Full name of the patient"
+    mandatory: true
+  - field: "diagnosis"
+    description: "Primary discharge diagnosis"
+    mandatory: true
+  - field: "medications"
+    description: "List of prescribed discharge medications, including dosage, frequency, and duration"
+    mandatory: true
+  - field: "follow_up"
+    description: "Details of follow-up care, appointment schedules, or warnings"
+    mandatory: true
+  - field: "physician_signature"
+    description: "Signature or name of the discharging physician"
+    mandatory: true
+
+normalization_standards:
+  terminology_mappings:
+    - primary: "Essential hypertension (ICD-10-CM I10)"
+      synonyms: ["high blood pressure", "hypertension", "htn", "elevated bp"]
+    - primary: "Type 2 diabetes mellitus (ICD-10-CM E11)"
+      synonyms: ["t2dm", "diabetes type 2", "non-insulin dependent diabetes", "sugar diabetes"]
+    - primary: "Hyperlipidemia, unspecified (ICD-10-CM E78.5)"
+      synonyms: ["high cholesterol", "hypercholesterolemia", "lipid disorder"]
+    - primary: "Gastro-esophageal reflux disease (ICD-10-CM K21.9)"
+      synonyms: ["gerd", "acid reflux", "heartburn"]
+    - primary: "Acetaminophen 500mg Oral Tablet"
+      synonyms: ["tylenol 500mg", "paracetamol 500mg", "acetaminophen"]
+    - primary: "Metformin 500mg Oral Tablet"
+      synonyms: ["glucophage 500mg", "metformin hcl 500mg"]
+    - primary: "Atorvastatin 20mg Oral Tablet"
+      synonyms: ["lipitor 20mg", "atorvastatin calcium"]
+    - primary: "Lisinopril 10mg Oral Tablet"
+      synonyms: ["prinivil 10mg", "zestril 10mg"]
+
+risk_scoring_matrix:
+  thresholds:
+    low_max: 2.0      # Auto-approve if risk score <= 2.0
+    medium_max: 8.0   # HITL Review if 2.0 < risk score <= 8.0
+    high: 8.0         # High Escalation HITL Review if risk score > 8.0
+  weights:
+    critical_med_discrepancy: 5.0     # EHR medication not in discharge, or wrong medication
+    dosage_discrepancy: 3.5           # Dosage mismatch for matching medications
+    missing_mandatory_field: 2.0      # Completeness omissions
+    careplan_discrepancy: 3.0         # Discharge follow-up conflicts with EHR care plan
+    missing_physician_signature: 1.0  # Compliance issue
+
+reporting:
+  formats:
+    - "JSON"
+    - "HTML"
+  output_directory: "d:/projects/capstone/reports"
+  enable_audit_trail: true

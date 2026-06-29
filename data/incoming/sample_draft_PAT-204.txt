@@ -1,0 +1,17 @@
+DATOS DEL PACIENTE
+Nombre: Eleanor Vance
+ID del Paciente: PAT-204
+
+DIAGNÓSTICO DE ALTA
+Diagnóstico principal: Reflujo ácido grave y presión arterial elevada.
+
+MEDICAMENTOS DE ALTA
+1. Tylenol 500mg dos veces al día durante 5 días.
+2. Glucophage 500mg una vez al día para azúcar.
+3. Prinivil 40mg al día para la presión.
+
+INSTRUCCIONES DE SEGUIMIENTO
+Evitar comidas picantes y grasas. Regresar para seguimiento médico en 2 semanas. Medir la presión diariamente.
+
+FIRMA MÉDICA
+Dra. Sarah Jenkins, MD

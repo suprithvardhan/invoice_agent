@@ -1,0 +1,17 @@
+PATIENT DEMOGRAPHICS
+Name: James Carter
+Patient ID: PAT-101
+Discharged From: General Ward
+
+DISCHARGE DIAGNOSIS
+Primary: Essential hypertension (ICD-10-CM I10)
+
+DISCHARGE MEDICATIONS
+1. Lisinopril 10mg once daily for blood pressure control
+2. Metformin 500mg twice daily for diabetes
+
+FOLLOW-UP INSTRUCTIONS
+Low sodium diet. Monitor blood pressure daily. Follow up with cardiologist in 4 weeks.
+
+PHYSICIAN SIGNATURE
+Dr. Marcus Aurelius, MD
